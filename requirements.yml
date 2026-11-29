@@ -1,0 +1,7 @@
+---
+roles:
+  - name: firewall
+    src: https://github.com/r4ven-ansible/firewall.git
+    scm: git
+    version: v1.0.0
+collections: []
