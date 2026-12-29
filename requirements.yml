@@ -1,7 +1,15 @@
 ---
 roles:
+  - name: workspace
+    src: https://git.r4ven.me/ansible/workspace.git
+    scm: git
+    version: v1.0.0
   - name: firewall
-    src: https://github.com/r4ven-ansible/firewall.git
+    src: https://git.r4ven.me/ansible/firewall.git
+    scm: git
+    version: v1.0.0
+  - name: openwrt
+    src: https://git.r4ven.me/ansible/openwrt.git
     scm: git
     version: v1.0.0
 collections: []
