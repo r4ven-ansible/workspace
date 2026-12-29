@@ -1,0 +1,11 @@
+---
+- name: Install OpenWrt via RAM rescue
+  hosts: all
+  serial: 1
+  gather_facts: false
+  become: true
+  vars:
+    ansible_host_key_checking: true
+  roles:
+    - role: openwrt
+      tags: [openwrt]
