@@ -1,9 +1,5 @@
 ---
 roles:
-  - name: workspace
-    src: https://git.r4ven.me/ansible/workspace.git
-    scm: git
-    version: v1.0.0
   - name: firewall
     src: https://git.r4ven.me/ansible/firewall.git
     scm: git
